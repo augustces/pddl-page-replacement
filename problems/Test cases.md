@@ -12,7 +12,7 @@ Configuração:
   - Nenhuma página inicialmente carregada.
   - As duas páginas devem terminar residentes na memória.
 
-Arquivo PDDL do problema CT01: 
+Arquivo PDDL do problema CT01: [CT01](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct01.pddl)
 
 
 ## CT02 - Substituição de página limpa
@@ -25,7 +25,7 @@ Configuração:
   - A página B está ausente.
   - O objetivo é remover A e carregar B no mesmo quadro.
 
-Arquivo PDDL do problema CT02: 
+Arquivo PDDL do problema CT02: [CT02](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct02.pddl)
 
 
 ## CT03 - Substituição de página modificada
@@ -39,7 +39,7 @@ Configuração:
   - Uma operação de escrita modifica A.
   - Para carregar B, A precisa ser removida.
 
-Arquivo PDDL do problema CT03: 
+Arquivo PDDL do problema CT03: [CT03](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct03.pddl)
 
 
 
@@ -54,22 +54,9 @@ Configuração:
   - A página A está residente e modificada.
   - O objetivo exige que A seja removida sem que tenha ocorrido escrita em disco.
 
-Arquivo PDDL do problema CT04: 
+Arquivo PDDL do problema CT04: [CT04](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct04.pddl)
 
 Nenhum plano deve ser encontrado.
-
-
-## CT04 - Tentativa de remover uma página modificada sem escrita em disco
-
-- Objetivo: verificar se o domínio impede a remoção de uma página modificada sem que suas alterações tenham sido persistidas.
-  
-
-Configuração:
-  - Um quadro de memória.
-  - A página A está residente e modificada.
-  - O objetivo exige que A seja removida sem que tenha ocorrido escrita em disco.
-
-Arquivo PDDL do problema CT05: 
 
 
 ## CT05 - Escrita em uma página sem remover sua residência
@@ -81,7 +68,7 @@ Configuração:
   - A página A começa limpa.
   - O objetivo é que A esteja modificada e continue residente.
 
-Arquivo PDDL do problema CT05: 
+Arquivo PDDL do problema CT05: [CT05](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct05.pddl)
 
 
 ## CT06 - Escrita em disco sem remoção da página
@@ -93,7 +80,7 @@ Configuração:
   - A página A começa modificada.
   - O objetivo é persistir suas alterações, mantendo-a residente.
 
-Arquivo PDDL do problema CT06: 
+Arquivo PDDL do problema CT06: [CT06](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct06.pddl)
 
 
 
@@ -106,7 +93,7 @@ Configuração:
   - A página A começa limpa.
   - O objetivo é remover A e deixar F1 livre.
 
-Arquivo PDDL do problema CT07: 
+Arquivo PDDL do problema CT07: [CT07](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct07.pddl)
 
 
 
@@ -120,7 +107,7 @@ Configuração:
   - B está modificada em F2.
   - Ambas precisam ser removidas.
 
-Arquivo PDDL do problema CT02: 
+Arquivo PDDL do problema CT08: [CT08](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct08.pddl)
 
 
 
@@ -135,7 +122,7 @@ Configuração:
   - C está ausente.
   - O objetivo é carregar C em F2, mantendo A em F1.
 
-Arquivo PDDL do problema CT02: 
+Arquivo PDDL do problema CT09: [CT09](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct09.pddl)
 
 
 ## CT10 - Impedir que uma página ocupe dois quadros simultaneamente
@@ -147,6 +134,6 @@ Configuração:
   - Uma única página A.
   - O objetivo exige que A esteja residente simultaneamente em F1 e F2.
 
-Arquivo PDDL do problema CT02: 
+Arquivo PDDL do problema CT10: [CT10](https://github.com/augustces/pddl-page-replacement/blob/main/problems/ct10.pddl)
 
 Nenhum plano deve ser encontrado.
